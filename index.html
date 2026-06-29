@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Everything delivered in minutes -</title>
+    <link rel="icon" href="blinkit-icon.ico" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- font awesome link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--Google fonts link-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo-section">
+        <img src="/images/blinkit-logo.webp" alt="Blinkit Logo" />
+      </div>
+      <div class="right-section">
+        <div class="location-bar">
+          <div class="title">Delivery in 8 minutes</div>
+          <label for="popup-toggle" class="subtitle">
+            B62, Pocket B, South City I, Sect..
+            <i class="fa-solid fa-angle-down"></i>
+          </label>
+        </div>
+        <div class="search-bar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder='Search "Chocolates"' />
+          </div>
+        </div>
+        <!-- Login Button triggers popup -->
+        <label for="login-toggle" class="profile-button">Login</label>
+        <div class="cart-button">
+          <i class="fa-solid fa-cart-shopping"></i> My Cart
+        </div>
+      </div>
+    </header>
+    <!-- Hidden checkboxes -->
+    <input type="checkbox" id="popup-toggle" hidden />
+    <input type="checkbox" id="login-toggle" hidden />
+    <!-- Location Popup -->
+    <div class="popup">
+      <div class="popup-content">
+        <label for="popup-toggle" class="close-btn"
+          ><i class="fa-solid fa-xmark"></i
+        ></label>
+        <h3>Change Location</h3>
+        <div class="location-options">
+          <button class="detect-btn">Detect my location</button>
+          <span>OR</span>
+          <input type="text" placeholder="search delivery location" />
+        </div>
+      </div>
+    </div>
+    <!-- Login Popup -->
+    <div class="login-popup">
+      <div class="login-box">
+        <label for="login-toggle" class="back-btn"
+          ><i class="fa-solid fa-arrow-left"></i
+        ></label>
+        <img src="blinkit-icon.ico" alt="blinkit" class="login-logo" />
+        <h2>India's last minute app</h2>
+        <p>Log in or Sign up</p>
+        <div class="input-box">
+          <span>+91</span>
+          <input type="tel" placeholder="Enter mobile number" maxlength="10" />
+        </div>
+        <button class="continue-btn">Continue</button>
+        <p class="terms">
+          By continuing, you agree to our <a href="#">Terms of service</a> &
+          <a href="#">Privacy policy</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- main -->
+
+    <main>
+      <div class="hero">
+        <img src="/images/hero-img.webp" alt="Paan-corner-img" />
+      </div>
+      <div class="sale-coupon-container">
+        <div class="sale-img-1">
+          <img src="/images/sale-img-1.avif" alt="Pharmacy-img" />
+        </div>
+        <div class="sale-img-2">
+          <img src="/images/sale-img-2.avif" alt="Pet-care-img" />
+        </div>
+        <div class="sale-img-2">
+          <img src="/images/sale-img-3.avif" alt="Diaper-img" />
+        </div>
+      </div>
+      <div class="widgets-container">
+        <img src="/images/widgets-img-1.avif" alt="Paan-corner-img" />
+        <img src="/images/widgets-img-2.avif" alt="Dairy-Bread-img" />
+        <img src="/images/widgets-img-3.avif" alt="Fruits-vegetable-img" />
+        <img src="/images/widgets-img-4.avif" alt="Colddrinks-juices-img" />
+        <img src="/images/widgets-img-5.avif" alt="Snacks-munchies-img" />
+        <img
+          src="/images/widgets-img-6.avif"
+          alt="Breakfast-instant-food-img"
+        />
+        <img src="/images/widgets-img-7.avif" alt="Sweet-tooth-img" />
+        <img src="/images/widgets-img-8.avif" alt="Bakery-Biscuits-img" />
+        <img
+          src="/images/widgets-img-9.avif"
+          alt="Tea-Coffee-HealthDrink-img"
+        />
+        <img src="/images/widgets-img-10.avif" alt="Atta-rice-dal-img" />
+        <img src="/images/widgets-img-11.avif" alt="masala-oil-img" />
+        <img src="/images/widgets-img-12.avif" alt="sauces-spreads-img" />
+        <img
+          src="/images/widgets-img-13.avif"
+          alt="organic-healthy-living-img"
+        />
+        <img src="/images/widgets-img-14.avif" alt="baby-care-img" />
+        <img src="/images/widgets-img-15.avif" alt="pharma-wellness-img" />
+        <img src="/images/widgets-img-16.avif" alt="cleaning-essentials-img" />
+        <img src="/images/widgets-img-17.avif" alt="home-office-img" />
+        <img src="/images/widgets-img-18.avif" alt="personal-care-img" />
+        <img src="/images/widgets-img-19.avif" alt="pet-care-img" />
+        <img src="/images/widgets-img-20.avif" alt="Sweet-tooth-img" />
+      </div>
+
+      <!-- slider 1 -->
+      <div class="slider-product-container">
+        <div class="slider-product-header">
+          Dairy & Bread
+          <a href="#" class="see-all">see all</a>
+        </div>
+
+        <div class="slider-wrapper">
+          <button class="scroll-btn left">&#10094;</button>
+
+          <div class="slider-product-cards">
+            <!-- card 1 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-1.avif"
+                alt="Milk-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Amul Taaza Toned Milk</div>
+                <div class="product-quantity">500 ml</div>
+                <div class="product-price">
+                  <div>₹29</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 2 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-2.avif"
+                alt="Milk-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Amul Gold Full Cream Milk</div>
+                <div class="product-quantity">500 ml</div>
+                <div class="product-price">
+                  <div>₹35</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 3 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-3.avif"
+                alt="Curd-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Amul Masti Pouch Curd</div>
+                <div class="product-quantity">390 g</div>
+                <div class="product-price">
+                  <div>₹35</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 4 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-4.avif"
+                alt="Butter-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Amul Salted Butter</div>
+                <div class="product-quantity">100 g</div>
+                <div class="product-price">
+                  <div>₹58</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 5 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-5.avif"
+                alt="Cow-milk-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Amul Cow Milk</div>
+                <div class="product-quantity">500 ml</div>
+                <div class="product-price">
+                  <div>₹30</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 6 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-6.avif"
+                alt="Mother-dairy-toned-milk-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Mother Dairy Toned Milk</div>
+                <div class="product-quantity">500 ml</div>
+                <div class="product-price">
+                  <div>₹29</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 7 -->
+            <div class="card">
+              <img
+                src="/images/slider-product-card-img-7.avif"
+                alt="Curd-img"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Amul Masti Pouch Curd</div>
+                <div class="product-quantity">390 g</div>
+                <div class="product-price">
+                  <div>₹35</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="scroll-btn right">&#10095;</button>
+        </div>
+      </div>
+
+      <!-- slider 2 -->
+      <div class="slider-product-container">
+        <div class="slider-product-header">
+          Rolling paper & tobacco
+          <a href="#" class="see-all">see all</a>
+        </div>
+
+        <div class="slider-wrapper">
+          <button class="scroll-btn left">&#10094;</button>
+
+          <div class="slider-product-cards">
+            <!-- card 1 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-1.avif"
+                alt="Rolling Paper"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Ultimate Rolling Paper with Filter Tips &amp; Tips
+                </div>
+                <div class="product-quantity">32 pieces</div>
+                <div class="product-price">
+                  <div>₹90</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 2 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-2.avif"
+                alt="Rolling Cones"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Perfect Rolled Cones (Natural) - Bongchie
+                </div>
+                <div class="product-quantity">3 pack</div>
+                <div class="product-price">
+                  <div>₹45</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 3 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-3.avif"
+                alt="Rolling Paper Cones"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Brown Rolling Paper Cones - Stash Pro
+                </div>
+                <div class="product-quantity">6 pieces</div>
+                <div class="product-price">
+                  <div>₹90</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 4 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-4.avif"
+                alt="Brown Ripper Rolling Paper"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Brown Ripper Rolling Paper 32 Leaves + 32...
+                </div>
+                <div class="product-quantity">64 pieces</div>
+                <div class="product-price">
+                  <div>₹120</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 5 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-5.avif"
+                alt="Colour Roach"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Colour Roach - Stash Pro</div>
+                <div class="product-quantity">32 sheets</div>
+                <div class="product-price">
+                  <div>₹50</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 6 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-6.avif"
+                alt="Booklet Brown Leaves"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Booklet of 32 Brown Leaves and Tips Rolling
+                </div>
+                <div class="product-quantity">1 unit</div>
+                <div class="product-price">
+                  <div>₹90</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 7 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-7.avif"
+                alt="Rolling Paper Blue"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Ultimate Rolling Paper with Filter Tips (Blue)
+                </div>
+                <div class="product-quantity">32 Leaves + 32 Filters</div>
+                <div class="product-price">
+                  <div>₹80</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 8 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-8.avif"
+                alt="Thins Pre-Rolled Paper"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Thins Pre-Rolled Rolling Paper By LIT
+                </div>
+                <div class="product-quantity">1 pack</div>
+                <div class="product-price">
+                  <div>₹25</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 9 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-9.avif"
+                alt="Brown Rolling Paper King Size"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Brown Rolling Paper (King Size) - Stash Pro
+                </div>
+                <div class="product-quantity">1 unit (32 pieces)</div>
+                <div class="product-price">
+                  <div>₹50</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 10 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-10.avif"
+                alt="Thins Pre Rolled Cones"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Thins Pre Rolled Cones by LIT</div>
+                <div class="product-quantity">3 pack (6 pieces)</div>
+                <div class="product-price">
+                  <div>₹60</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 11 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-11.avif"
+                alt="Classic Filter Tips RAW"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Classic Filter Tips & Rolling Paper (King...
+                </div>
+                <div class="product-quantity">32 + 32 pieces</div>
+                <div class="product-price">
+                  <div>₹149</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 12 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-12.avif"
+                alt="Super Slim Brown Paper"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Super Slim Brown Rolling Paper by...
+                </div>
+                <div class="product-quantity">32 pieces</div>
+                <div class="product-price">
+                  <div>₹55</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 13 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-13.avif"
+                alt="Perfect Ultra Thin Cones"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Perfect Ultra Thin Pre Rolled Cones by...
+                </div>
+                <div class="product-quantity">6 pieces</div>
+                <div class="product-price">
+                  <div>₹90</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 14 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-14.avif"
+                alt="Brown Rolling Paper Roach"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Brown Rolling Paper + Roach with Crushing...
+                </div>
+                <div class="product-quantity">1 pack</div>
+                <div class="product-price">
+                  <div>₹222</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 15 -->
+            <div class="card">
+              <img
+                src="/images/slider2-product-card-img-15.avif"
+                alt="RAW Brown Classic Slim"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock-img" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Brown Classic Slim Rolling Paper (King...
+                </div>
+                <div class="product-quantity">32 pieces</div>
+                <div class="product-price">
+                  <div>₹79</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="scroll-btn right">&#10095;</button>
+        </div>
+      </div>
+
+      <!-- slider 3 -->
+      <div class="slider-product-container">
+        <div class="slider-product-header">
+          Snacks & Munchies
+          <a href="#" class="see-all">see all</a>
+        </div>
+
+        <div class="slider-wrapper">
+          <button class="scroll-btn left">&#10094;</button>
+
+          <div class="slider-product-cards">
+            <!-- card 1 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-1.avif"
+                alt="Kettle Sea Salt Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Rock Sea Salt & English Vinegar
+                </div>
+                <div class="product-quantity">113 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 2 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-2.avif"
+                alt="Protein Peanuts"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Protein Chef Baked Coated Peanuts...
+                </div>
+                <div class="product-quantity">50 g</div>
+                <div class="product-price">
+                  <div>₹69</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 3 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-3.avif"
+                alt="Pringles Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Pringles Original Potato Chips - Pack of 2
+                </div>
+                <div class="product-quantity">2 × 107 g</div>
+                <div class="product-price">
+                  <div>₹187</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 4 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-4.avif"
+                alt="Lime Chilli Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Air Fried Lime & Chilli Potato
+                </div>
+                <div class="product-quantity">80 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 5 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-5.avif"
+                alt="Cheddar Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Mature Cheddar & Red Onions
+                </div>
+                <div class="product-quantity">56 g</div>
+                <div class="product-price">
+                  <div>₹44</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 6 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-6.avif"
+                alt="Choco Spread"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Beanly Choco Hazelnut Spread with Breadsti...
+                </div>
+                <div class="product-quantity">52 g</div>
+                <div class="product-price">
+                  <div>₹98</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 7 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-7.avif"
+                alt="BBQ Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Air Fried Sweet & Smoky BBQ
+                </div>
+                <div class="product-quantity">80 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 8 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-8.avif"
+                alt="Jalapenos Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Sharp Jalapenos & Cream
+                </div>
+                <div class="product-quantity">56 g</div>
+                <div class="product-price">
+                  <div>₹44</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 9 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-9.avif"
+                alt="Cheese Balls"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Kab's Jackpot Cheese Balls</div>
+                <div class="product-quantity">60 g</div>
+                <div class="product-price">
+                  <div>₹65</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 10 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-10.avif"
+                alt="Rice Paper"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">Moi Soi White Rice Paper</div>
+                <div class="product-quantity">100 g</div>
+                <div class="product-price">
+                  <div>₹152</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 11 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-11.avif"
+                alt="Dill Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Air Fried Spicy Dill Pickle Potato
+                </div>
+                <div class="product-quantity">80 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 12 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-12.avif"
+                alt="Bikaneri Bhujia"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Protein Chef Baked Bikaneri Bhujia Sev
+                </div>
+                <div class="product-quantity">80 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 13 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-13.avif"
+                alt="Crunchy Crisps"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kab's Jackpot Fiery and Crunchy Crisps
+                </div>
+                <div class="product-quantity">80 g</div>
+                <div class="product-price">
+                  <div>₹65</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 14 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-14.avif"
+                alt="Himalayan Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Potato Chips - Himalayan Pi...
+                </div>
+                <div class="product-quantity">113 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 15 -->
+            <div class="card">
+              <img
+                src="/images/slider3-product-card-img-15.avif"
+                alt="Sweet Chilli Chips"
+              />
+              <div class="product-details">
+                <div class="product-time">
+                  <div>
+                    <img src="/images/clock.avif" alt="clock" />
+                    <p>8 MINS</p>
+                  </div>
+                </div>
+                <div class="product-title">
+                  Kettle Studio Sweet Chilli With Lime & Basil
+                </div>
+                <div class="product-quantity">113 g</div>
+                <div class="product-price">
+                  <div>₹99</div>
+                  <div class="Add">ADD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="scroll-btn right">&#10095;</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <div class="Useful-links">
+          <div class="heading">Useful Links</div>
+          <div class="footer-links">
+            <ul>
+              <li>Blog</li>
+              <li>Privacy</li>
+              <li>Terms</li>
+              <li>FAQ</li>
+              <li>Security</li>
+              <li>Contact</li>
+            </ul>
+            <ul>
+              <li>Partner</li>
+              <li>Franchise</li>
+              <li>Seller</li>
+              <li>Warehouse</li>
+              <li>Deliver</li>
+              <li>Resources</li>
+            </ul>
+            <ul>
+              <li>Recipes</li>
+              <li>Bistro</li>
+              <li>District</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="category">
+          <div class="heading">
+            Categories <span class="see-all">see all</span>
+          </div>
+
+          <div class="category-links">
+            <ul>
+              <li>Vegetables & Fruits</li>
+              <li>Cold Drinks & Juices</li>
+              <li>Bakery & Biscuits</li>
+              <li>Dry Fruits, Masala & Oil</li>
+              <li>Paan Corner</li>
+              <li>Pharma & Wellness</li>
+              <li>Personal Care</li>
+              <li>Magazines</li>
+              <li>Electronics % Electricals</li>
+              <li>Toys & Games</li>
+              <li>Rakhi Gifts</li>
+            </ul>
+            <ul>
+              <li>Dairy & Breakfast</li>
+              <li>Instant & Frozen Food</li>
+              <li>Sweet Tooth</li>
+              <li>Sauces & Spreads</li>
+              <li>Organic & Premium</li>
+              <li>Cleaning Essentials</li>
+              <li>Pet Care</li>
+              <li>Kitchen & Dining</li>
+              <li>Stationary Needs</li>
+              <li>Print Store</li>
+            </ul>
+            <ul>
+              <li>Munchies</li>
+              <li>Tea, Coffee & Health Drinks</li>
+              <li>Atta, Rice & Dal</li>
+              <li>Chicken, Meat & Fish</li>
+              <li>Baby Care</li>
+              <li>Home & Office</li>
+              <li>Beauty & Cosmetics</li>
+              <li>Fashion & Accessories</li>
+              <li>Books</li>
+              <li>E-Gift Cards</li>
+            </ul>
+          </div>
+        </div>
+        
+      </div>
+
+      <div class="bottom-section">
+        <div class="address">
+          © Blink Commerce Private Limited, 2016-2025
+        </div>
+        <div class="download-app">
+          <span>Download App</span>
+          <img
+            src="/images/Appstore.webp"
+            alt="App Store"
+          />
+          <img
+            src="/images/googleplay.webp"
+            alt="Google Play"
+          />
+        </div>
+
+        <div class="social-icons">
+          <span><i class="fa-brands fa-square-facebook"></i></span>
+          <span><i class="fa-brands fa-square-x-twitter"></i></span>
+          <span><i class="fa-brands fa-square-instagram"></i></span>
+          <span><i class="fa-brands fa-square-linkedin"></i></span>
+        </div>
+      </div>
+
+      <p class="legal-text">
+        “Blinkit” is owned & managed by "Blink Commerce Private Limited" and is
+        not related, linked or interconnected in whatsoever manner or nature, to
+        “GROFFR.COM” which is a real estate services business operated by
+        “Redstone Consultancy Services Private Limited”.
+      </p>
+    </footer>
+  </body>
+</html>
